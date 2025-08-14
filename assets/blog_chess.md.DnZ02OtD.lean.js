@@ -1,0 +1,1 @@
+import{_ as l,c as i,o as e,ae as o}from"./chunks/framework.Cd-3tpCq.js";const s=JSON.parse('{"title":"国际象棋","description":"","frontmatter":{},"headers":[],"relativePath":"blog/chess.md","filePath":"blog/chess.md"}'),r={name:"blog/chess.md"};function t(h,a,d,c,p,n){return e(),i("div",null,a[0]||(a[0]=[o("",39)]))}const b=l(r,[["render",t]]);export{s as __pageData,b as default};

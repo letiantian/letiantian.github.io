@@ -1,0 +1,1 @@
+import{_ as e,c as a,o as r,ae as o}from"./chunks/framework.Cd-3tpCq.js";const c=JSON.parse('{"title":"关于","description":"","frontmatter":{},"headers":[],"relativePath":"about.md","filePath":"about.md"}'),n={name:"about.md"};function i(p,t,h,s,l,_){return r(),a("div",null,t[0]||(t[0]=[o("",8)]))}const d=e(n,[["render",i]]);export{c as __pageData,d as default};
